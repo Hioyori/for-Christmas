@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Surprises for Maaluu ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="snow"></canvas>
+
+<nav class="navbar">
+    <a href="index.html" class="brand">FOR MAALUU <span>♥</span></a>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#letter">My Letter</a>
+        <a href="index.html#memories">Memories</a>
+        <button id="themeToggle" class="theme-btn">☀</button>
+    </div>
+</nav>
+
+<section class="surprise-hero section-padding">
+
+    <p class="eyebrow">A FEW LITTLE THINGS FOR YOU</p>
+
+    <h1>Little surprises,<br><span>big feelings.</span></h1>
+
+    <p>
+        I made these little gifts just for you.
+        Choose any box and discover what's inside.
+    </p>
+
+    <div class="surprise-star">✦ ♡ ✦</div>
+
+</section>
+
+<!-- GIFTS -->
+<section class="gift-section section-padding">
+
+    <p class="eyebrow">PICK YOUR LITTLE PRESENT</p>
+
+    <h2>Four gifts, <span>just for you.</span></h2>
+
+    <div class="gift-grid">
+
+        <button class="gift-box"
+            data-title="A little kindness"
+            data-message="Never change your beautiful heart. You deserve kindness, respect and happiness. ❤️">
+            <span class="gift-emoji">🎁</span>
+            <span>Gift No. 01</span>
+            <strong>Open me</strong>
+        </button>
+
+        <button class="gift-box"
+            data-title="A New Year wish"
+            data-message="My wish for you in 2027 is simple: more smiles, peaceful days, good health and beautiful opportunities. ✨">
+            <span class="gift-emoji">🎀</span>
+            <span>Gift No. 02</span>
+            <strong>Open me</strong>
+        </button>
+
+        <button class="gift-box"
+            data-title="A reminder"
+            data-message="Even on difficult days, remember that you are valuable, special and worthy of genuine love. Never doubt yourself. 💗">
+            <span class="gift-emoji">💝</span>
+            <span>Gift No. 03</span>
+            <strong>Open me</strong>
+        </button>
+
+        <button class="gift-box"
+            data-title="One more thing"
+            data-message="Whatever tomorrow brings, I hope life gives you everything beautiful that your heart deserves. Merry Christmas, Maaluu. ❤️">
+            <span class="gift-emoji">🎄</span>
+            <span>Gift No. 04</span>
+            <strong>Open me</strong>
+        </button>
+
+    </div>
+
+</section>
+
+<!-- QUOTES -->
+<section class="quotes-section section-padding">
+
+    <p class="eyebrow">SOME WORDS FOR YOUR HEART</p>
+
+    <h2>Little words, <span>big feelings.</span></h2>
+
+    <div class="quote-card">
+        <span>01</span>
+        <p>"You deserve a love that feels like peace, not confusion."</p>
+        <small>♡ A gentle reminder</small>
+    </div>
+
+    <div class="quote-card">
+        <span>02</span>
+        <p>"Understanding each other is more beautiful than winning an argument."</p>
+        <small>♡ Something I believe</small>
+    </div>
+
+    <div class="quote-card">
+        <span>03</span>
+        <p>"Kindness is never weakness. A pure heart is always worth protecting."</p>
+        <small>♡ Never forget this</small>
+    </div>
+
+    <div class="quote-card">
+        <span>04</span>
+        <p>"Even the longest winter gives way to a new spring."</p>
+        <small>♡ Keep hoping</small>
+    </div>
+
+</section>
+
+<!-- CHRISTMAS MESSAGE -->
+<section class="christmas-message section-padding">
+
+    <div class="big-heart">❤️</div>
+
+    <p class="eyebrow">DECEMBER 2026</p>
+
+    <h2>Merry Christmas<br><span>& Happy New Year!</span></h2>
+
+    <p>
+        May your Christmas sparkle with happiness
+        and may 2027 bring you a thousand new reasons to smile.
+    </p>
+
+    <div class="final-signature">Still, it's you. ❤️</div>
+
+    <a href="index.html" class="primary-btn">Back to our little world ♡</a>
+
+</section>
+
+<!-- GIFT POPUP -->
+<div class="gift-popup" id="giftPopup">
+
+    <div class="gift-popup-content">
+
+        <button class="popup-close" id="popupClose">×</button>
+
+        <div class="popup-sparkle">✦ ✨ ✦</div>
+
+        <div class="popup-gift" id="popupEmoji">🎁</div>
+
+        <p class="eyebrow">A LITTLE MESSAGE FOR YOU</p>
+
+        <h2 id="popupTitle">For my Maaluu</h2>
+
+        <p id="popupText"></p>
+
+        <div class="popup-heart">Still, it's you. ❤️</div>
+
+        <button class="primary-btn" id="popupOkay">
+            Close with love ♡
+        </button>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Especially made for Maaluu ❤️</p>
+    <span>WITH LOVE · CHRISTMAS 2026</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
